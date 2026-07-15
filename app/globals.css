@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#090909;
+
+    color:white;
+
+    font-family:Arial,Helvetica,sans-serif;
+
+    overflow-x:hidden;
+}
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:-250px;
+
+left:-250px;
+
+width:600px;
+
+height:600px;
+
+background:red;
+
+filter:blur(220px);
+
+opacity:.12;
+
+animation:glow 8s infinite alternate;
+
+pointer-events:none;
+
+}
+
+@keyframes glow{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+100%{
+
+transform:translate(180px,120px);
+
+}
+
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#991b1b;
+    border-radius:999px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#060606;
+
+color:white;
+
+overflow-x:hidden;
+
+}
+.noise {
+  position: absolute;
+  inset: 0;
+  opacity: .035;
+  pointer-events: none;
+
+  background-image:
+  radial-gradient(circle,#ffffff 1px,transparent 1px);
+
+  background-size:6px 6px;
+}
+@media (pointer:fine){
+
+*{
+
+cursor:none;
+
+}
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 0, 0, .35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 0, 0, .6);
+}
+.shine{
+
+transition:
+left .75s cubic-bezier(.22,.61,.36,1),
+opacity .15s;
+
+}
+
+.group:hover .shine{
+
+left:130%;
+opacity:.18;
+
+}
+
+.shine-red{
+
+transition:
+left .75s cubic-bezier(.22,.61,.36,1),
+opacity .15s;
+
+}
+
+.group:hover .shine-red{
+
+left:145%;
+opacity:.4;
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* по горизонтали */
+    justify-content: center;  /* по вертикали */
+    text-align: center;
+}
